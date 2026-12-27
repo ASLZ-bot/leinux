@@ -1,10 +1,10 @@
-# [![](assets/desktop/banner.svg)](https://github.com/AsabaLazy/leinux)
+# [![](assets/desktop/banner.svg)](https://github.com/ASLZ-bot/leinux)
 
-[![CI](https://github.com/AsabaLazy/leinux/actions/workflows/ci.yml/badge.svg)](https://github.com/AsabaLazy/leinux/actions/workflows/ci.yml)
-[![Core Check](https://github.com/AsabaLazy/leinux/actions/workflows/check-core.yml/badge.svg)](https://github.com/AsabaLazy/leinux/actions/workflows/check-core.yml)
-[![Version](https://img.shields.io/github/v/tag/AsabaLazy/leinux?label=version)](https://github.com/AsabaLazy/leinux/tags)
-[![Arch Repo](https://img.shields.io/badge/Arch_Linux-aslz-1793d1?logo=arch-linux&logoColor=white)](https://github.com/AsabaLazy/aur-ASLZ)
-[![License](https://img.shields.io/github/license/AsabaLazy/leinux)](LICENSE)
+[![CI](https://github.com/ASLZ-bot/leinux/actions/workflows/ci.yml/badge.svg)](https://github.com/ASLZ-bot/leinux/actions/workflows/ci.yml)
+[![Core Check](https://github.com/ASLZ-bot/leinux/actions/workflows/check-core.yml/badge.svg)](https://github.com/ASLZ-bot/leinux/actions/workflows/check-core.yml)
+[![Version](https://img.shields.io/github/v/tag/ASLZ-bot/leinux?label=version)](https://github.com/ASLZ-bot/leinux/tags)
+[![Arch Repo](https://img.shields.io/badge/Arch_Linux-aslz-1793d1?logo=arch-linux&logoColor=white)](https://github.com/ASLZ-bot/aur-aslz)
+[![License](https://img.shields.io/github/license/ASLZ-bot/leinux)](LICENSE)
 
 [English](README.md) | [中文](README_zh-CN.md)
 
@@ -55,7 +55,7 @@ lgd -a jp %command%
 
 ### Arch Linux (`[aslz]` repository)
 
-Add the `[aslz]` repository from [AsabaLazy/aur-ASLZ](https://github.com/AsabaLazy/aur-ASLZ) to `/etc/pacman.conf`, then install:
+Add the `[aslz]` repository from [ASLZ-bot/aur-aslz](https://github.com/ASLZ-bot/aur-aslz) to `/etc/pacman.conf`, then install:
 
 ```bash
 sudo pacman -Sy leinux-bin
@@ -64,7 +64,7 @@ sudo pacman -Sy leinux-bin
 ### Generic Linux (Debian / Ubuntu / Fedora / Arch / openSUSE)
 
 ```bash
-git clone https://github.com/AsabaLazy/leinux.git
+git clone https://github.com/ASLZ-bot/leinux.git
 cd leinux
 sudo ./install.sh
 ```

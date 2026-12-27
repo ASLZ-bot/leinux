@@ -34,7 +34,7 @@ elif [ -x "$SCRIPT_DIR/target/release/leinux" ]; then
 else
     ver=$(sed -n 's/^version = "\([^"]*\)"/\1/p' "$SCRIPT_DIR/Cargo.toml" 2>/dev/null | head -n1 || true)
     if [ -n "$ver" ]; then
-        rel_url="https://github.com/AsabaLazy/leinux/releases/download/v${ver}/leinux-v${ver}-x86_64.tar.gz"
+        rel_url="https://github.com/ASLZ-bot/leinux/releases/download/v${ver}/leinux-v${ver}-x86_64.tar.gz"
         echo "[INFO] 正在下载 Leinux v${ver} 预编译二进制..."
         if curl -fsSL --retry 3 -o "$tmp_dir/leinux.tar.gz" "$rel_url"; then
             tar -xzf "$tmp_dir/leinux.tar.gz" -C "$tmp_dir"
